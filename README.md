@@ -305,4 +305,3 @@ The generated outputs should therefore be interpreted as historically calibrated
 If you use this repository, cite it as:
 
 ```text
-Hasegawa, I. Historical Urban Algorithm Simulation Research Grade: A source-anchored and uncertainty-aware simulation of urban development from kinship villages to industrial metropolises. GitHub repository.
