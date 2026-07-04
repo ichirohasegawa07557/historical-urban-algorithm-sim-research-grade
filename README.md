@@ -299,9 +299,3 @@ This project does not claim that all simulated values are directly observed hist
 - animated visualization for model interpretation
 
 The generated outputs should therefore be interpreted as historically calibrated simulation results, not as direct reconstructions of exact historical events.
-
-### Suggested Citation Statement
-
-If you use this repository, cite it as:
-
-```text
