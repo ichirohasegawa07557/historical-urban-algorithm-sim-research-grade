@@ -1,0 +1,21 @@
+{
+  "era": "ancient_rome",
+  "representative_city": "Ancient Rome",
+  "period_label": "Roman imperial city",
+  "historical_order": 7,
+  "architectural_stage": "forum, basilica, aqueducts, baths, amphitheater, insulae, road network",
+  "years": 10,
+  "seed": 42,
+  "final_population": 144,
+  "final_wealth": 0.7689855419557728,
+  "final_trade": 0.44660296748150596,
+  "final_infrastructure": 0.24650141370681808,
+  "final_sanitation": 0.9461897578129881,
+  "final_pollution": 0.1043047830167327,
+  "final_disease_risk": 0.19702162084120595,
+  "total_births": 4,
+  "total_deaths": 127,
+  "total_in_migration": 84,
+  "total_out_migration": 67,
+  "event_count": 89
+}

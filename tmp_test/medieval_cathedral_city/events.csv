@@ -1,0 +1,13 @@
+month,year,event_type,description,severity
+3,1,mortality,1 deaths recorded this month.,0.00847457627118644
+4,1,mortality,1 deaths recorded this month.,0.008547008547008548
+5,1,mortality,2 deaths recorded this month.,0.017391304347826087
+7,1,mortality,1 deaths recorded this month.,0.008771929824561403
+8,1,mortality,1 deaths recorded this month.,0.008849557522123894
+9,1,mortality,2 deaths recorded this month.,0.018018018018018018
+10,1,mortality,1 deaths recorded this month.,0.00909090909090909
+13,2,mortality,1 deaths recorded this month.,0.009259259259259259
+13,2,plague_wave,Plague Wave occurred with severity 0.30.,0.2981007673524896
+18,2,mortality,2 deaths recorded this month.,0.019230769230769232
+22,2,mortality,1 deaths recorded this month.,0.010101010101010102
+23,2,mortality,1 deaths recorded this month.,0.01020408163265306

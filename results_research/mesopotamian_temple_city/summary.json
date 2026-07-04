@@ -1,0 +1,21 @@
+{
+  "era": "mesopotamian_temple_city",
+  "representative_city": "Uruk",
+  "period_label": "Early urban temple city",
+  "historical_order": 3,
+  "architectural_stage": "temple precinct, mudbrick walls, ziggurat prototype, canals, administrative storage",
+  "years": 40,
+  "seed": 42,
+  "final_population": 2,
+  "final_wealth": 0.24782350021882169,
+  "final_trade": 0.09281665889369511,
+  "final_infrastructure": 0.0,
+  "final_sanitation": 1.0,
+  "final_pollution": 0.0,
+  "final_disease_risk": 0.275,
+  "total_births": 2,
+  "total_deaths": 602,
+  "total_in_migration": 180,
+  "total_out_migration": 258,
+  "event_count": 261
+}

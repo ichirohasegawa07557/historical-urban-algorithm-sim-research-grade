@@ -1,0 +1,17 @@
+month,year,event_type,description,severity
+1,1,mortality,1 deaths recorded this month.,0.008403361344537815
+2,1,mortality,1 deaths recorded this month.,0.00847457627118644
+3,1,mortality,1 deaths recorded this month.,0.008620689655172414
+4,1,mortality,2 deaths recorded this month.,0.017543859649122806
+5,1,mortality,2 deaths recorded this month.,0.017857142857142856
+9,1,mortality,2 deaths recorded this month.,0.01834862385321101
+10,1,mortality,1 deaths recorded this month.,0.009259259259259259
+13,2,mortality,2 deaths recorded this month.,0.01904761904761905
+13,2,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.59.,0.5889279993640671
+14,2,mortality,2 deaths recorded this month.,0.019417475728155338
+16,2,mortality,2 deaths recorded this month.,0.02
+17,2,mortality,1 deaths recorded this month.,0.01020408163265306
+19,2,mortality,2 deaths recorded this month.,0.020833333333333332
+20,2,mortality,1 deaths recorded this month.,0.010752688172043012
+22,2,mortality,2 deaths recorded this month.,0.02197802197802198
+24,2,mortality,1 deaths recorded this month.,0.011235955056179775

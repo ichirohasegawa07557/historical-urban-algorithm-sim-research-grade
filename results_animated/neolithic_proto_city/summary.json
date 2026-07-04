@@ -1,0 +1,21 @@
+{
+  "era": "neolithic_proto_city",
+  "representative_city": "Catalhoyuk",
+  "period_label": "Neolithic proto-urban settlement",
+  "historical_order": 2,
+  "architectural_stage": "dense mudbrick housing, roof access, shrine rooms, no formal streets",
+  "years": 8,
+  "seed": 42,
+  "final_population": 65,
+  "final_wealth": 0.6426907257080687,
+  "final_trade": 0.06185954708388676,
+  "final_infrastructure": 0.0,
+  "final_sanitation": 0.5341646178213344,
+  "final_pollution": 0.0,
+  "final_disease_risk": 0.39716304910405,
+  "total_births": 1,
+  "total_deaths": 111,
+  "total_in_migration": 2,
+  "total_out_migration": 47,
+  "event_count": 73
+}

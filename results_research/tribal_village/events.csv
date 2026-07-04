@@ -1,0 +1,157 @@
+month,year,event_type,description,severity
+1,1,mortality,1 deaths recorded this month.,0.003861003861003861
+2,1,mortality,2 deaths recorded this month.,0.007751937984496124
+3,1,mortality,1 deaths recorded this month.,0.0038910505836575876
+4,1,mortality,2 deaths recorded this month.,0.007874015748031496
+5,1,mortality,1 deaths recorded this month.,0.003968253968253968
+6,1,mortality,2 deaths recorded this month.,0.00796812749003984
+7,1,mortality,2 deaths recorded this month.,0.008064516129032258
+8,1,mortality,2 deaths recorded this month.,0.008130081300813009
+9,1,mortality,3 deaths recorded this month.,0.012396694214876033
+10,1,mortality,2 deaths recorded this month.,0.008333333333333333
+12,1,mortality,2 deaths recorded this month.,0.008403361344537815
+13,2,mortality,4 deaths recorded this month.,0.017094017094017096
+14,2,mortality,4 deaths recorded this month.,0.017391304347826087
+15,2,mortality,3 deaths recorded this month.,0.01327433628318584
+16,2,mortality,1 deaths recorded this month.,0.004464285714285714
+17,2,mortality,2 deaths recorded this month.,0.00904977375565611
+18,2,mortality,2 deaths recorded this month.,0.0091324200913242
+19,2,mortality,4 deaths recorded this month.,0.018604651162790697
+21,2,mortality,3 deaths recorded this month.,0.014150943396226415
+22,2,mortality,2 deaths recorded this month.,0.009523809523809525
+23,2,mortality,1 deaths recorded this month.,0.004784688995215311
+24,2,mortality,2 deaths recorded this month.,0.009708737864077669
+26,3,mortality,1 deaths recorded this month.,0.004901960784313725
+27,3,mortality,3 deaths recorded this month.,0.014925373134328358
+28,3,mortality,4 deaths recorded this month.,0.02030456852791878
+29,3,mortality,1 deaths recorded this month.,0.00510204081632653
+30,3,mortality,3 deaths recorded this month.,0.015625
+31,3,mortality,2 deaths recorded this month.,0.010638297872340425
+32,3,mortality,1 deaths recorded this month.,0.005376344086021506
+33,3,mortality,1 deaths recorded this month.,0.005405405405405406
+34,3,mortality,3 deaths recorded this month.,0.016666666666666666
+35,3,mortality,3 deaths recorded this month.,0.01694915254237288
+36,3,mortality,1 deaths recorded this month.,0.005681818181818182
+37,4,mortality,1 deaths recorded this month.,0.005747126436781609
+38,4,mortality,1 deaths recorded this month.,0.005780346820809248
+39,4,mortality,1 deaths recorded this month.,0.005813953488372093
+40,4,mortality,3 deaths recorded this month.,0.017964071856287425
+42,4,mortality,2 deaths recorded this month.,0.012195121951219513
+44,4,mortality,5 deaths recorded this month.,0.03164556962025317
+45,4,mortality,2 deaths recorded this month.,0.01282051282051282
+46,4,mortality,1 deaths recorded this month.,0.0064516129032258064
+47,4,mortality,3 deaths recorded this month.,0.02
+48,4,mortality,4 deaths recorded this month.,0.0273972602739726
+49,5,harvest_failure,Harvest Failure occurred with severity 0.36.,0.35694506206167875
+50,5,mortality,1 deaths recorded this month.,0.006993006993006993
+51,5,mortality,2 deaths recorded this month.,0.014285714285714285
+52,5,mortality,2 deaths recorded this month.,0.014598540145985401
+53,5,mortality,2 deaths recorded this month.,0.014814814814814815
+54,5,mortality,3 deaths recorded this month.,0.022727272727272728
+55,5,mortality,3 deaths recorded this month.,0.0234375
+56,5,mortality,1 deaths recorded this month.,0.007874015748031496
+56,5,harvest_failure,Harvest Failure occurred with severity 0.35.,0.34746695174314657
+57,5,mortality,3 deaths recorded this month.,0.024390243902439025
+58,5,mortality,1 deaths recorded this month.,0.008333333333333333
+59,5,mortality,2 deaths recorded this month.,0.01694915254237288
+60,5,mortality,1 deaths recorded this month.,0.008547008547008548
+62,6,mortality,2 deaths recorded this month.,0.017391304347826087
+63,6,mortality,1 deaths recorded this month.,0.008928571428571428
+64,6,mortality,2 deaths recorded this month.,0.01818181818181818
+65,6,mortality,1 deaths recorded this month.,0.009259259259259259
+66,6,mortality,6 deaths recorded this month.,0.058823529411764705
+67,6,mortality,1 deaths recorded this month.,0.009900990099009901
+68,6,mortality,1 deaths recorded this month.,0.01
+70,6,mortality,3 deaths recorded this month.,0.030927835051546393
+71,6,mortality,2 deaths recorded this month.,0.021052631578947368
+73,7,mortality,1 deaths recorded this month.,0.010638297872340425
+75,7,mortality,2 deaths recorded this month.,0.02197802197802198
+77,7,mortality,3 deaths recorded this month.,0.034482758620689655
+78,7,mortality,1 deaths recorded this month.,0.011627906976744186
+79,7,mortality,2 deaths recorded this month.,0.024096385542168676
+80,7,mortality,1 deaths recorded this month.,0.012195121951219513
+81,7,mortality,1 deaths recorded this month.,0.0125
+82,7,mortality,2 deaths recorded this month.,0.025974025974025976
+83,7,mortality,2 deaths recorded this month.,0.02666666666666667
+84,7,mortality,1 deaths recorded this month.,0.0136986301369863
+85,8,mortality,1 deaths recorded this month.,0.013888888888888888
+88,8,mortality,1 deaths recorded this month.,0.014084507042253521
+89,8,mortality,1 deaths recorded this month.,0.014285714285714285
+90,8,mortality,1 deaths recorded this month.,0.014705882352941176
+91,8,mortality,2 deaths recorded this month.,0.03076923076923077
+93,8,mortality,1 deaths recorded this month.,0.015873015873015872
+94,8,mortality,4 deaths recorded this month.,0.06779661016949153
+95,8,mortality,1 deaths recorded this month.,0.017241379310344827
+98,9,mortality,2 deaths recorded this month.,0.03571428571428571
+99,9,mortality,1 deaths recorded this month.,0.01818181818181818
+102,9,mortality,2 deaths recorded this month.,0.038461538461538464
+103,9,drought,Drought occurred with severity 0.28.,0.2773976956761379
+106,9,mortality,1 deaths recorded this month.,0.0196078431372549
+109,10,mortality,1 deaths recorded this month.,0.02040816326530612
+112,10,mortality,2 deaths recorded this month.,0.0425531914893617
+113,10,mortality,1 deaths recorded this month.,0.021739130434782608
+114,10,mortality,1 deaths recorded this month.,0.022222222222222223
+116,10,mortality,1 deaths recorded this month.,0.022727272727272728
+117,10,mortality,1 deaths recorded this month.,0.023255813953488372
+118,10,mortality,1 deaths recorded this month.,0.023809523809523808
+119,10,mortality,1 deaths recorded this month.,0.024390243902439025
+120,10,mortality,2 deaths recorded this month.,0.05128205128205128
+121,11,mortality,1 deaths recorded this month.,0.02631578947368421
+124,11,mortality,1 deaths recorded this month.,0.027777777777777776
+130,11,mortality,1 deaths recorded this month.,0.030303030303030304
+133,12,mortality,2 deaths recorded this month.,0.06451612903225806
+134,12,mortality,1 deaths recorded this month.,0.03333333333333333
+146,13,mortality,1 deaths recorded this month.,0.034482758620689655
+148,13,mortality,2 deaths recorded this month.,0.07407407407407407
+151,13,mortality,1 deaths recorded this month.,0.038461538461538464
+152,13,mortality,1 deaths recorded this month.,0.04
+156,13,mortality,1 deaths recorded this month.,0.045454545454545456
+161,14,mortality,1 deaths recorded this month.,0.047619047619047616
+162,14,mortality,1 deaths recorded this month.,0.05
+164,14,drought,Drought occurred with severity 0.28.,0.2813955392759968
+165,14,mortality,1 deaths recorded this month.,0.05263157894736842
+169,15,mortality,1 deaths recorded this month.,0.05555555555555555
+170,15,mortality,1 deaths recorded this month.,0.058823529411764705
+176,15,mortality,1 deaths recorded this month.,0.0625
+180,15,mortality,1 deaths recorded this month.,0.06666666666666667
+181,16,mortality,1 deaths recorded this month.,0.07142857142857142
+184,16,mortality,1 deaths recorded this month.,0.07692307692307693
+187,16,mortality,1 deaths recorded this month.,0.08333333333333333
+191,16,harvest_failure,Harvest Failure occurred with severity 0.38.,0.37752411423978716
+195,17,harvest_failure,Harvest Failure occurred with severity 0.20.,0.203903492397497
+203,17,drought,Drought occurred with severity 0.49.,0.48895153229933097
+207,18,harvest_failure,Harvest Failure occurred with severity 0.19.,0.1894620777992306
+210,18,harvest_failure,Harvest Failure occurred with severity 0.70.,0.6999487411232809
+218,19,mortality,1 deaths recorded this month.,0.1
+221,19,mortality,1 deaths recorded this month.,0.1111111111111111
+221,19,drought,Drought occurred with severity 0.76.,0.758699092877814
+224,19,harvest_failure,Harvest Failure occurred with severity 0.81.,0.8117966821163619
+224,19,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.70.,0.7043586137754503
+225,19,mortality,1 deaths recorded this month.,0.125
+225,19,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.61.,0.6085356258470858
+227,19,mortality,1 deaths recorded this month.,0.14285714285714285
+243,21,mortality,2 deaths recorded this month.,0.4
+243,21,drought,Drought occurred with severity 0.33.,0.3280235836884223
+259,22,drought,Drought occurred with severity 0.19.,0.19168555183548794
+274,23,drought,Drought occurred with severity 0.33.,0.3304792750685305
+275,23,drought,Drought occurred with severity 0.20.,0.19838854336347073
+278,24,harvest_failure,Harvest Failure occurred with severity 0.49.,0.491129097425817
+282,24,drought,Drought occurred with severity 0.55.,0.5480719858245982
+287,24,mortality,1 deaths recorded this month.,0.5
+289,25,harvest_failure,Harvest Failure occurred with severity 0.28.,0.28199418815827815
+291,25,mortality,1 deaths recorded this month.,1.0
+291,25,harvest_failure,Harvest Failure occurred with severity 0.83.,0.8320400371920667
+313,27,drought,Drought occurred with severity 0.65.,0.6491294149435006
+322,27,drought,Drought occurred with severity 0.67.,0.6657606726112295
+334,28,epidemic,Epidemic occurred with severity 0.43.,0.433942307245335
+351,30,drought,Drought occurred with severity 0.36.,0.3556551321454111
+364,31,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.24.,0.23568585398626063
+371,31,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.46.,0.4565343308609896
+390,33,inter_clan_conflict,Inter Clan Conflict occurred with severity 0.60.,0.5978853459788175
+402,34,drought,Drought occurred with severity 0.77.,0.7733781863940483
+419,35,drought,Drought occurred with severity 0.37.,0.3685391177902675
+421,36,drought,Drought occurred with severity 0.22.,0.22273270941926748
+423,36,drought,Drought occurred with severity 0.42.,0.4222030582915286
+426,36,harvest_failure,Harvest Failure occurred with severity 0.20.,0.20338519632948204
+450,38,harvest_failure,Harvest Failure occurred with severity 0.24.,0.24457036073047922
+454,38,harvest_failure,Harvest Failure occurred with severity 0.43.,0.42714662198268083

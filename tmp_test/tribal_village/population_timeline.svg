@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="54" y="30" font-family="Arial" font-size="20">Ethnic Kinship Village Simulation Timeline</text>
+<line x1="54" y1="366" x2="846" y2="366" stroke="#222"/>
+<line x1="54" y1="54" x2="54" y2="366" stroke="#222"/>
+<polyline points="54.0,54.0 88.4,74.8 122.9,85.2 157.3,106.0 191.7,126.8 226.2,126.8 260.6,126.8 295.0,137.2 329.5,158.0 363.9,168.4 398.3,168.4 432.8,178.8 467.2,199.6 501.7,230.8 536.1,230.8 570.5,262.0 605.0,272.4 639.4,272.4 673.8,314.0 708.3,324.4 742.7,324.4 777.1,345.2 811.6,355.6 846.0,366.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<polyline points="54.0,140.1 88.4,141.7 122.9,142.3 157.3,142.1 191.7,142.2 226.2,142.8 260.6,143.4 295.0,144.3 329.5,145.1 363.9,145.4 398.3,146.1 432.8,146.2 467.2,146.6 501.7,148.2 536.1,148.9 570.5,149.0 605.0,149.3 639.4,150.1 673.8,149.9 708.3,151.3 742.7,152.1 777.1,152.1 811.6,153.2 846.0,154.5" fill="none" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="54" y="402" font-family="Arial" font-size="12">Month</text>
+<text x="64" y="72" font-family="Arial" font-size="12">Population and normalized health trend</text>
+<text x="660" y="42" font-family="Arial" font-size="12" fill="#1f77b4">Population</text>
+<text x="660" y="60" font-family="Arial" font-size="12" fill="#2ca02c">Average health</text>
+</svg>

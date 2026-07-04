@@ -1,0 +1,21 @@
+{
+  "era": "medieval_cathedral_city",
+  "representative_city": "Medieval Florence",
+  "period_label": "Medieval communal city",
+  "historical_order": 9,
+  "architectural_stage": "cathedral, piazza, guild halls, bridges, defensive towers, compact streets",
+  "years": 10,
+  "seed": 42,
+  "final_population": 80,
+  "final_wealth": 0.8125022614906093,
+  "final_trade": 0.24345164857630774,
+  "final_infrastructure": 0.004602024753725544,
+  "final_sanitation": 0.6550216417947887,
+  "final_pollution": 0.19011294736726708,
+  "final_disease_risk": 0.3841819508463279,
+  "total_births": 1,
+  "total_deaths": 161,
+  "total_in_migration": 44,
+  "total_out_migration": 54,
+  "event_count": 99
+}

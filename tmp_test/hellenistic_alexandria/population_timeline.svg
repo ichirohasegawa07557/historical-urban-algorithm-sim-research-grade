@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="54" y="30" font-family="Arial" font-size="20">Alexandria Simulation Timeline</text>
+<line x1="54" y1="366" x2="846" y2="366" stroke="#222"/>
+<line x1="54" y1="54" x2="54" y2="366" stroke="#222"/>
+<polyline points="54.0,54.0 88.4,116.4 122.9,116.4 157.3,147.6 191.7,116.4 226.2,116.4 260.6,147.6 295.0,116.4 329.5,116.4 363.9,116.4 398.3,210.0 432.8,178.8 467.2,303.6 501.7,272.4 536.1,272.4 570.5,241.2 605.0,303.6 639.4,303.6 673.8,366.0 708.3,334.8 742.7,334.8 777.1,303.6 811.6,334.8 846.0,334.8" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<polyline points="54.0,139.9 88.4,139.9 122.9,139.5 157.3,139.4 191.7,139.7 226.2,139.6 260.6,139.1 295.0,139.8 329.5,139.0 363.9,137.9 398.3,137.7 432.8,138.2 467.2,137.7 501.7,137.4 536.1,137.3 570.5,137.2 605.0,137.5 639.4,136.8 673.8,136.7 708.3,136.3 742.7,136.0 777.1,136.2 811.6,136.9 846.0,137.0" fill="none" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="54" y="402" font-family="Arial" font-size="12">Month</text>
+<text x="64" y="72" font-family="Arial" font-size="12">Population and normalized health trend</text>
+<text x="660" y="42" font-family="Arial" font-size="12" fill="#1f77b4">Population</text>
+<text x="660" y="60" font-family="Arial" font-size="12" fill="#2ca02c">Average health</text>
+</svg>

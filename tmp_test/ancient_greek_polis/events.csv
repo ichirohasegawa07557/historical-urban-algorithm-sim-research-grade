@@ -1,0 +1,18 @@
+month,year,event_type,description,severity
+2,1,mortality,1 deaths recorded this month.,0.008403361344537815
+4,1,mortality,1 deaths recorded this month.,0.008547008547008548
+4,1,epidemic,Epidemic occurred with severity 0.64.,0.6431296876162423
+5,1,mortality,1 deaths recorded this month.,0.008620689655172414
+5,1,factional_stasis,Factional Stasis occurred with severity 0.84.,0.8369232150787586
+6,1,war_mobilization,War Mobilization occurred with severity 0.45.,0.4511297166207767
+8,1,mortality,1 deaths recorded this month.,0.008771929824561403
+9,1,mortality,1 deaths recorded this month.,0.008849557522123894
+13,2,mortality,1 deaths recorded this month.,0.00909090909090909
+14,2,mortality,2 deaths recorded this month.,0.018518518518518517
+16,2,mortality,1 deaths recorded this month.,0.009345794392523364
+17,2,mortality,1 deaths recorded this month.,0.009433962264150943
+18,2,factional_stasis,Factional Stasis occurred with severity 0.68.,0.6777464618297409
+20,2,mortality,1 deaths recorded this month.,0.009523809523809525
+21,2,factional_stasis,Factional Stasis occurred with severity 0.29.,0.2915467562933598
+22,2,mortality,2 deaths recorded this month.,0.019417475728155338
+23,2,mortality,1 deaths recorded this month.,0.00980392156862745

@@ -1,0 +1,12 @@
+month,year,event_type,description,severity
+3,1,mortality,1 deaths recorded this month.,0.00847457627118644
+4,1,mortality,1 deaths recorded this month.,0.008547008547008548
+5,1,mortality,2 deaths recorded this month.,0.017391304347826087
+7,1,mortality,1 deaths recorded this month.,0.008771929824561403
+12,1,mortality,1 deaths recorded this month.,0.008928571428571428
+14,2,mortality,3 deaths recorded this month.,0.027522935779816515
+16,2,mortality,2 deaths recorded this month.,0.018691588785046728
+18,2,mortality,1 deaths recorded this month.,0.009433962264150943
+19,2,mortality,3 deaths recorded this month.,0.029411764705882353
+21,2,mortality,2 deaths recorded this month.,0.02
+23,2,mortality,1 deaths recorded this month.,0.010101010101010102

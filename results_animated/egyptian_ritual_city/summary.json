@@ -1,0 +1,21 @@
+{
+  "era": "egyptian_ritual_city",
+  "representative_city": "Thebes",
+  "period_label": "Ancient Egyptian ceremonial city",
+  "historical_order": 4,
+  "architectural_stage": "river axis, temple complexes, processional routes, storage, monumental masonry",
+  "years": 8,
+  "seed": 42,
+  "final_population": 96,
+  "final_wealth": 0.7589683614482313,
+  "final_trade": 0.2088977974112059,
+  "final_infrastructure": 0.24496906950531533,
+  "final_sanitation": 0.7251149537139581,
+  "final_pollution": 0.011874798865484548,
+  "final_disease_risk": 0.31084773910066216,
+  "total_births": 0,
+  "total_deaths": 95,
+  "total_in_migration": 19,
+  "total_out_migration": 48,
+  "event_count": 70
+}

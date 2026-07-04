@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="54" y="30" font-family="Arial" font-size="20">Early Modern Amsterdam Simulation Timeline</text>
+<line x1="54" y1="366" x2="846" y2="366" stroke="#222"/>
+<line x1="54" y1="54" x2="54" y2="366" stroke="#222"/>
+<polyline points="54.0,171.0 88.4,249.0 122.9,210.0 157.3,171.0 191.7,132.0 226.2,93.0 260.6,93.0 295.0,93.0 329.5,54.0 363.9,93.0 398.3,171.0 432.8,132.0 467.2,93.0 501.7,132.0 536.1,93.0 570.5,93.0 605.0,93.0 639.4,54.0 673.8,132.0 708.3,93.0 742.7,210.0 777.1,210.0 811.6,288.0 846.0,366.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<polyline points="54.0,139.9 88.4,138.8 122.9,138.6 157.3,138.1 191.7,137.9 226.2,138.0 260.6,137.9 295.0,137.8 329.5,137.8 363.9,137.5 398.3,137.7 432.8,137.3 467.2,137.4 501.7,137.5 536.1,138.1 570.5,138.0 605.0,137.9 639.4,137.4 673.8,137.3 708.3,137.5 742.7,137.7 777.1,137.6 811.6,137.6 846.0,138.0" fill="none" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="54" y="402" font-family="Arial" font-size="12">Month</text>
+<text x="64" y="72" font-family="Arial" font-size="12">Population and normalized health trend</text>
+<text x="660" y="42" font-family="Arial" font-size="12" fill="#1f77b4">Population</text>
+<text x="660" y="60" font-family="Arial" font-size="12" fill="#2ca02c">Average health</text>
+</svg>

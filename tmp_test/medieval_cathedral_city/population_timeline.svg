@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="54" y="30" font-family="Arial" font-size="20">Medieval Florence Simulation Timeline</text>
+<line x1="54" y1="366" x2="846" y2="366" stroke="#222"/>
+<line x1="54" y1="54" x2="54" y2="366" stroke="#222"/>
+<polyline points="54.0,54.0 88.4,68.2 122.9,82.4 157.3,96.5 191.7,124.9 226.2,124.9 260.6,139.1 295.0,153.3 329.5,181.6 363.9,195.8 398.3,195.8 432.8,210.0 467.2,224.2 501.7,224.2 536.1,252.5 570.5,252.5 605.0,252.5 639.4,309.3 673.8,309.3 708.3,337.6 742.7,337.6 777.1,351.8 811.6,366.0 846.0,366.0" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<polyline points="54.0,140.7 88.4,141.4 122.9,141.3 157.3,141.4 191.7,141.2 226.2,141.6 260.6,142.0 295.0,142.4 329.5,142.3 363.9,143.2 398.3,143.6 432.8,143.7 467.2,144.2 501.7,144.6 536.1,145.2 570.5,145.6 605.0,146.1 639.4,145.7 673.8,146.1 708.3,145.0 742.7,145.4 777.1,145.4 811.6,146.5 846.0,147.0" fill="none" stroke="#2ca02c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="54" y="402" font-family="Arial" font-size="12">Month</text>
+<text x="64" y="72" font-family="Arial" font-size="12">Population and normalized health trend</text>
+<text x="660" y="42" font-family="Arial" font-size="12" fill="#1f77b4">Population</text>
+<text x="660" y="60" font-family="Arial" font-size="12" fill="#2ca02c">Average health</text>
+</svg>

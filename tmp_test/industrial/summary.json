@@ -1,0 +1,21 @@
+{
+  "era": "industrial_london",
+  "representative_city": "Industrial London",
+  "period_label": "Industrial modern metropolis",
+  "historical_order": 12,
+  "architectural_stage": "factories, rail terminals, warehouses, working-class housing, sewers, public works",
+  "years": 1,
+  "seed": 3,
+  "final_population": 95,
+  "final_wealth": 0.663319376547275,
+  "final_trade": 0.875268882133561,
+  "final_infrastructure": 0.561106692859065,
+  "final_sanitation": 0.5262761524933876,
+  "final_pollution": 0.33272125408659714,
+  "final_disease_risk": 0.38234759744463376,
+  "total_births": 0,
+  "total_deaths": 8,
+  "total_in_migration": 5,
+  "total_out_migration": 2,
+  "event_count": 9
+}

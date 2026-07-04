@@ -1,0 +1,12 @@
+month,year,event_type,description,severity
+3,1,mortality,1 deaths recorded this month.,0.00847457627118644
+4,1,mortality,2 deaths recorded this month.,0.017241379310344827
+5,1,mortality,2 deaths recorded this month.,0.017543859649122806
+7,1,mortality,1 deaths recorded this month.,0.008849557522123894
+14,2,mortality,2 deaths recorded this month.,0.01834862385321101
+15,2,fire,Fire occurred with severity 0.48.,0.4803251164374015
+16,2,mortality,2 deaths recorded this month.,0.018691588785046728
+19,2,mortality,3 deaths recorded this month.,0.02912621359223301
+21,2,mortality,2 deaths recorded this month.,0.019801980198019802
+22,2,grain_shortage,Grain Shortage occurred with severity 0.45.,0.44905735593914586
+23,2,mortality,1 deaths recorded this month.,0.01

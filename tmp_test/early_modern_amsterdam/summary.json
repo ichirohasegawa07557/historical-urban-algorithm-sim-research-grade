@@ -1,0 +1,21 @@
+{
+  "era": "early_modern_amsterdam",
+  "representative_city": "Early Modern Amsterdam",
+  "period_label": "Early modern mercantile city",
+  "historical_order": 11,
+  "architectural_stage": "canal ring, warehouses, exchange, townhouses, docks, printing quarter",
+  "years": 2,
+  "seed": 1,
+  "final_population": 116,
+  "final_wealth": 0.7202331761557865,
+  "final_trade": 0.9094406748046449,
+  "final_infrastructure": 0.5847541505855276,
+  "final_sanitation": 0.5822459177730903,
+  "final_pollution": 0.24752432178488887,
+  "final_disease_risk": 0.34571879313639614,
+  "total_births": 0,
+  "total_deaths": 12,
+  "total_in_migration": 13,
+  "total_out_migration": 5,
+  "event_count": 8
+}

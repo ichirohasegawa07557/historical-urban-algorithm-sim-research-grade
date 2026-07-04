@@ -1,0 +1,170 @@
+month,year,event_type,description,severity
+1,1,mortality,1 deaths recorded this month.,0.003861003861003861
+2,1,mortality,1 deaths recorded this month.,0.003861003861003861
+3,1,mortality,1 deaths recorded this month.,0.00390625
+4,1,mortality,3 deaths recorded this month.,0.011857707509881422
+5,1,mortality,1 deaths recorded this month.,0.00398406374501992
+6,1,mortality,2 deaths recorded this month.,0.008064516129032258
+8,1,mortality,1 deaths recorded this month.,0.0040650406504065045
+9,1,mortality,2 deaths recorded this month.,0.00819672131147541
+10,1,mortality,2 deaths recorded this month.,0.00823045267489712
+12,1,mortality,1 deaths recorded this month.,0.004098360655737705
+13,2,mortality,2 deaths recorded this month.,0.008264462809917356
+14,2,mortality,1 deaths recorded this month.,0.004132231404958678
+16,2,mortality,4 deaths recorded this month.,0.01680672268907563
+17,2,mortality,1 deaths recorded this month.,0.004219409282700422
+18,2,mortality,3 deaths recorded this month.,0.01282051282051282
+21,2,mortality,2 deaths recorded this month.,0.008547008547008548
+23,2,mortality,2 deaths recorded this month.,0.008620689655172414
+24,2,mortality,2 deaths recorded this month.,0.008733624454148471
+25,3,mortality,2 deaths recorded this month.,0.008771929824561403
+26,3,mortality,2 deaths recorded this month.,0.00881057268722467
+27,3,mortality,1 deaths recorded this month.,0.0044444444444444444
+28,3,mortality,2 deaths recorded this month.,0.009009009009009009
+29,3,mortality,4 deaths recorded this month.,0.01834862385321101
+31,3,mortality,1 deaths recorded this month.,0.0045662100456621
+32,3,mortality,1 deaths recorded this month.,0.0045662100456621
+33,3,mortality,2 deaths recorded this month.,0.009216589861751152
+35,3,mortality,6 deaths recorded this month.,0.028169014084507043
+36,3,mortality,3 deaths recorded this month.,0.014354066985645933
+37,4,mortality,2 deaths recorded this month.,0.009708737864077669
+38,4,mortality,1 deaths recorded this month.,0.0048543689320388345
+40,4,mortality,4 deaths recorded this month.,0.02
+41,4,mortality,2 deaths recorded this month.,0.010050251256281407
+42,4,mortality,3 deaths recorded this month.,0.015306122448979591
+44,4,mortality,2 deaths recorded this month.,0.010362694300518135
+45,4,mortality,2 deaths recorded this month.,0.010416666666666666
+46,4,mortality,3 deaths recorded this month.,0.015789473684210527
+47,4,mortality,3 deaths recorded this month.,0.016042780748663103
+48,4,mortality,2 deaths recorded this month.,0.010810810810810811
+48,4,harbor_disruption,Harbor Disruption occurred with severity 0.69.,0.6928720516217264
+49,5,mortality,1 deaths recorded this month.,0.005405405405405406
+50,5,mortality,1 deaths recorded this month.,0.005405405405405406
+51,5,mortality,1 deaths recorded this month.,0.005494505494505495
+52,5,mortality,2 deaths recorded this month.,0.011111111111111112
+55,5,mortality,1 deaths recorded this month.,0.005649717514124294
+56,5,mortality,2 deaths recorded this month.,0.011428571428571429
+58,5,mortality,2 deaths recorded this month.,0.011494252873563218
+59,5,mortality,1 deaths recorded this month.,0.005780346820809248
+62,6,mortality,2 deaths recorded this month.,0.011560693641618497
+63,6,mortality,2 deaths recorded this month.,0.011627906976744186
+64,6,mortality,2 deaths recorded this month.,0.011764705882352941
+65,6,mortality,1 deaths recorded this month.,0.0058823529411764705
+67,6,mortality,1 deaths recorded this month.,0.0058823529411764705
+68,6,mortality,1 deaths recorded this month.,0.005952380952380952
+69,6,mortality,2 deaths recorded this month.,0.012195121951219513
+70,6,mortality,2 deaths recorded this month.,0.012345679012345678
+71,6,mortality,1 deaths recorded this month.,0.006172839506172839
+72,6,mortality,1 deaths recorded this month.,0.006211180124223602
+75,7,mortality,1 deaths recorded this month.,0.006329113924050633
+76,7,mortality,2 deaths recorded this month.,0.012738853503184714
+79,7,mortality,2 deaths recorded this month.,0.01282051282051282
+84,7,mortality,2 deaths recorded this month.,0.012903225806451613
+85,8,mortality,1 deaths recorded this month.,0.006493506493506494
+86,8,mortality,2 deaths recorded this month.,0.013157894736842105
+87,8,mortality,1 deaths recorded this month.,0.006578947368421052
+87,8,war_mobilization,War Mobilization occurred with severity 0.70.,0.7043586137754503
+88,8,mortality,1 deaths recorded this month.,0.006578947368421052
+89,8,mortality,3 deaths recorded this month.,0.02
+90,8,epidemic,Epidemic occurred with severity 0.49.,0.4915002612271694
+91,8,mortality,3 deaths recorded this month.,0.020134228187919462
+92,8,mortality,1 deaths recorded this month.,0.006756756756756757
+93,8,mortality,2 deaths recorded this month.,0.013793103448275862
+94,8,mortality,1 deaths recorded this month.,0.006944444444444444
+95,8,mortality,3 deaths recorded this month.,0.02142857142857143
+97,9,mortality,1 deaths recorded this month.,0.007194244604316547
+97,9,epidemic,Epidemic occurred with severity 0.62.,0.6168289535191129
+100,9,mortality,1 deaths recorded this month.,0.007352941176470588
+100,9,factional_stasis,Factional Stasis occurred with severity 0.67.,0.6691787276406663
+102,9,mortality,1 deaths recorded this month.,0.007462686567164179
+107,9,mortality,2 deaths recorded this month.,0.015267175572519083
+108,9,mortality,2 deaths recorded this month.,0.015503875968992248
+109,10,mortality,1 deaths recorded this month.,0.0078125
+111,10,mortality,2 deaths recorded this month.,0.016
+112,10,mortality,2 deaths recorded this month.,0.01639344262295082
+113,10,mortality,1 deaths recorded this month.,0.008264462809917356
+114,10,mortality,2 deaths recorded this month.,0.01680672268907563
+116,10,mortality,2 deaths recorded this month.,0.017094017094017096
+117,10,mortality,3 deaths recorded this month.,0.02654867256637168
+118,10,mortality,2 deaths recorded this month.,0.018018018018018018
+120,10,mortality,2 deaths recorded this month.,0.01834862385321101
+121,11,mortality,1 deaths recorded this month.,0.009345794392523364
+122,11,mortality,3 deaths recorded this month.,0.028846153846153848
+123,11,mortality,2 deaths recorded this month.,0.0196078431372549
+124,11,mortality,1 deaths recorded this month.,0.009900990099009901
+125,11,mortality,4 deaths recorded this month.,0.041666666666666664
+128,11,mortality,2 deaths recorded this month.,0.021739130434782608
+129,11,mortality,1 deaths recorded this month.,0.01098901098901099
+130,11,mortality,1 deaths recorded this month.,0.011111111111111112
+133,12,mortality,2 deaths recorded this month.,0.022988505747126436
+134,12,mortality,1 deaths recorded this month.,0.011764705882352941
+139,12,mortality,1 deaths recorded this month.,0.012345679012345678
+140,12,mortality,1 deaths recorded this month.,0.012658227848101266
+141,12,mortality,1 deaths recorded this month.,0.01282051282051282
+142,12,mortality,2 deaths recorded this month.,0.02631578947368421
+143,12,mortality,2 deaths recorded this month.,0.02702702702702703
+144,12,mortality,1 deaths recorded this month.,0.0136986301369863
+150,13,mortality,2 deaths recorded this month.,0.029411764705882353
+154,13,mortality,1 deaths recorded this month.,0.015151515151515152
+155,13,mortality,1 deaths recorded this month.,0.015625
+156,13,mortality,1 deaths recorded this month.,0.015873015873015872
+157,14,war_mobilization,War Mobilization occurred with severity 0.75.,0.7538679586833418
+158,14,mortality,3 deaths recorded this month.,0.05
+164,14,mortality,1 deaths recorded this month.,0.017543859649122806
+167,14,mortality,1 deaths recorded this month.,0.01818181818181818
+169,15,mortality,1 deaths recorded this month.,0.018518518518518517
+170,15,mortality,1 deaths recorded this month.,0.018867924528301886
+172,15,mortality,1 deaths recorded this month.,0.0196078431372549
+175,15,mortality,1 deaths recorded this month.,0.02
+182,16,mortality,3 deaths recorded this month.,0.06521739130434782
+183,16,mortality,1 deaths recorded this month.,0.022222222222222223
+189,16,mortality,1 deaths recorded this month.,0.023255813953488372
+192,16,mortality,2 deaths recorded this month.,0.04878048780487805
+196,17,war_mobilization,War Mobilization occurred with severity 0.79.,0.794746888663964
+197,17,mortality,2 deaths recorded this month.,0.05128205128205128
+198,17,mortality,1 deaths recorded this month.,0.02631578947368421
+202,17,mortality,1 deaths recorded this month.,0.02702702702702703
+204,17,mortality,1 deaths recorded this month.,0.027777777777777776
+213,18,mortality,1 deaths recorded this month.,0.029411764705882353
+215,18,mortality,1 deaths recorded this month.,0.03125
+216,18,mortality,1 deaths recorded this month.,0.03225806451612903
+218,19,mortality,1 deaths recorded this month.,0.03333333333333333
+222,19,mortality,2 deaths recorded this month.,0.07407407407407407
+226,19,factional_stasis,Factional Stasis occurred with severity 0.80.,0.8015203178238581
+227,19,mortality,1 deaths recorded this month.,0.038461538461538464
+229,20,mortality,1 deaths recorded this month.,0.04
+236,20,war_mobilization,War Mobilization occurred with severity 0.28.,0.27510946706119843
+243,21,mortality,1 deaths recorded this month.,0.041666666666666664
+248,21,harbor_disruption,Harbor Disruption occurred with severity 0.45.,0.45060078583266705
+253,22,mortality,1 deaths recorded this month.,0.045454545454545456
+257,22,war_mobilization,War Mobilization occurred with severity 0.33.,0.33481872108541055
+261,22,mortality,1 deaths recorded this month.,0.047619047619047616
+262,22,mortality,1 deaths recorded this month.,0.05
+265,23,mortality,1 deaths recorded this month.,0.05555555555555555
+272,23,war_mobilization,War Mobilization occurred with severity 0.84.,0.8360636276604426
+278,24,mortality,2 deaths recorded this month.,0.125
+279,24,mortality,1 deaths recorded this month.,0.06666666666666667
+280,24,mortality,1 deaths recorded this month.,0.07142857142857142
+281,24,harbor_disruption,Harbor Disruption occurred with severity 0.24.,0.2403656143376105
+284,24,mortality,1 deaths recorded this month.,0.07692307692307693
+285,24,harbor_disruption,Harbor Disruption occurred with severity 0.29.,0.29455001044329143
+303,26,factional_stasis,Factional Stasis occurred with severity 0.53.,0.5283982035433096
+315,27,harbor_disruption,Harbor Disruption occurred with severity 0.48.,0.4759242509862458
+321,27,mortality,1 deaths recorded this month.,0.09090909090909091
+330,28,mortality,1 deaths recorded this month.,0.1
+350,30,mortality,1 deaths recorded this month.,0.1111111111111111
+351,30,harbor_disruption,Harbor Disruption occurred with severity 0.61.,0.6142341021067312
+360,30,epidemic,Epidemic occurred with severity 0.27.,0.2737912072058627
+367,31,harbor_disruption,Harbor Disruption occurred with severity 0.20.,0.20199319204914704
+370,31,war_mobilization,War Mobilization occurred with severity 0.76.,0.7643175654551416
+380,32,mortality,1 deaths recorded this month.,0.14285714285714285
+384,32,mortality,1 deaths recorded this month.,0.16666666666666666
+385,33,mortality,1 deaths recorded this month.,0.2
+412,35,mortality,1 deaths recorded this month.,0.25
+423,36,war_mobilization,War Mobilization occurred with severity 0.45.,0.4492955324774809
+443,37,war_mobilization,War Mobilization occurred with severity 0.18.,0.17541146232131372
+461,39,mortality,1 deaths recorded this month.,0.25
+465,39,mortality,1 deaths recorded this month.,0.3333333333333333
+473,40,war_mobilization,War Mobilization occurred with severity 0.79.,0.7901631893867582
+476,40,epidemic,Epidemic occurred with severity 0.63.,0.6321774333366498
+477,40,war_mobilization,War Mobilization occurred with severity 0.41.,0.40969622524399163

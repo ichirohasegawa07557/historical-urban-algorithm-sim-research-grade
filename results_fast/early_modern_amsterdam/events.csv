@@ -1,0 +1,94 @@
+month,year,event_type,description,severity
+3,1,mortality,1 deaths recorded this month.,0.003968253968253968
+4,1,mortality,1 deaths recorded this month.,0.003968253968253968
+5,1,mortality,1 deaths recorded this month.,0.003968253968253968
+6,1,mortality,1 deaths recorded this month.,0.003968253968253968
+7,1,mortality,1 deaths recorded this month.,0.00398406374501992
+8,1,mortality,3 deaths recorded this month.,0.012048192771084338
+9,1,mortality,1 deaths recorded this month.,0.004016064257028112
+10,1,mortality,1 deaths recorded this month.,0.004016064257028112
+10,1,harbor_disruption,Harbor Disruption occurred with severity 0.38.,0.3782817864877308
+12,1,mortality,1 deaths recorded this month.,0.004
+13,2,mortality,2 deaths recorded this month.,0.008032128514056224
+14,2,mortality,1 deaths recorded this month.,0.004016064257028112
+15,2,mortality,2 deaths recorded this month.,0.008064516129032258
+16,2,mortality,1 deaths recorded this month.,0.004016064257028112
+17,2,mortality,1 deaths recorded this month.,0.004016064257028112
+18,2,mortality,3 deaths recorded this month.,0.012145748987854251
+20,2,mortality,3 deaths recorded this month.,0.012244897959183673
+21,2,mortality,1 deaths recorded this month.,0.0040650406504065045
+22,2,mortality,1 deaths recorded this month.,0.004048582995951417
+23,2,mortality,1 deaths recorded this month.,0.004032258064516129
+24,2,mortality,1 deaths recorded this month.,0.004048582995951417
+25,3,mortality,1 deaths recorded this month.,0.004032258064516129
+26,3,mortality,2 deaths recorded this month.,0.00816326530612245
+27,3,mortality,2 deaths recorded this month.,0.00819672131147541
+28,3,mortality,3 deaths recorded this month.,0.0125
+30,3,mortality,1 deaths recorded this month.,0.0041841004184100415
+30,3,market_crash,Market Crash occurred with severity 0.36.,0.3646335351443992
+32,3,mortality,2 deaths recorded this month.,0.008403361344537815
+34,3,mortality,3 deaths recorded this month.,0.012875536480686695
+34,3,epidemic,Epidemic occurred with severity 0.41.,0.40622945201307803
+35,3,mortality,1 deaths recorded this month.,0.004291845493562232
+37,4,mortality,3 deaths recorded this month.,0.013043478260869565
+39,4,mortality,3 deaths recorded this month.,0.013100436681222707
+40,4,mortality,3 deaths recorded this month.,0.013215859030837005
+41,4,mortality,1 deaths recorded this month.,0.004405286343612335
+42,4,mortality,1 deaths recorded this month.,0.004405286343612335
+43,4,mortality,3 deaths recorded this month.,0.013392857142857142
+44,4,mortality,2 deaths recorded this month.,0.009009009009009009
+45,4,mortality,2 deaths recorded this month.,0.00909090909090909
+46,4,mortality,1 deaths recorded this month.,0.004545454545454545
+48,4,mortality,3 deaths recorded this month.,0.013824884792626729
+49,5,mortality,1 deaths recorded this month.,0.0045871559633027525
+50,5,mortality,2 deaths recorded this month.,0.009216589861751152
+51,5,mortality,1 deaths recorded this month.,0.004629629629629629
+52,5,mortality,1 deaths recorded this month.,0.004629629629629629
+53,5,mortality,2 deaths recorded this month.,0.009302325581395349
+56,5,mortality,1 deaths recorded this month.,0.004629629629629629
+59,5,mortality,1 deaths recorded this month.,0.0045662100456621
+60,5,mortality,1 deaths recorded this month.,0.0045871559633027525
+61,6,mortality,1 deaths recorded this month.,0.0045871559633027525
+64,6,mortality,1 deaths recorded this month.,0.004545454545454545
+66,6,mortality,1 deaths recorded this month.,0.0045045045045045045
+67,6,mortality,1 deaths recorded this month.,0.004484304932735426
+68,6,mortality,1 deaths recorded this month.,0.004484304932735426
+68,6,market_crash,Market Crash occurred with severity 0.33.,0.3326718127308064
+70,6,mortality,1 deaths recorded this month.,0.004524886877828055
+70,6,epidemic,Epidemic occurred with severity 0.83.,0.833984806673079
+72,6,mortality,3 deaths recorded this month.,0.0136986301369863
+74,7,mortality,1 deaths recorded this month.,0.004545454545454545
+75,7,mortality,1 deaths recorded this month.,0.0045871559633027525
+76,7,mortality,2 deaths recorded this month.,0.009174311926605505
+79,7,mortality,2 deaths recorded this month.,0.009302325581395349
+79,7,market_crash,Market Crash occurred with severity 0.75.,0.7526255743059901
+80,7,mortality,1 deaths recorded this month.,0.004651162790697674
+81,7,mortality,1 deaths recorded this month.,0.004651162790697674
+81,7,harbor_disruption,Harbor Disruption occurred with severity 0.81.,0.8104093009347844
+83,7,mortality,1 deaths recorded this month.,0.0047169811320754715
+84,7,mortality,2 deaths recorded this month.,0.009433962264150943
+86,8,mortality,1 deaths recorded this month.,0.0047169811320754715
+87,8,mortality,1 deaths recorded this month.,0.0047169811320754715
+88,8,mortality,1 deaths recorded this month.,0.004694835680751174
+89,8,mortality,3 deaths recorded this month.,0.014218009478672985
+90,8,mortality,1 deaths recorded this month.,0.0047169811320754715
+91,8,mortality,1 deaths recorded this month.,0.004761904761904762
+94,8,mortality,4 deaths recorded this month.,0.019138755980861243
+95,8,mortality,2 deaths recorded this month.,0.009615384615384616
+96,8,mortality,1 deaths recorded this month.,0.004807692307692308
+97,9,mortality,1 deaths recorded this month.,0.004807692307692308
+98,9,harbor_disruption,Harbor Disruption occurred with severity 0.77.,0.7744203569043175
+99,9,mortality,1 deaths recorded this month.,0.004830917874396135
+100,9,mortality,2 deaths recorded this month.,0.00980392156862745
+103,9,mortality,1 deaths recorded this month.,0.0049261083743842365
+104,9,mortality,2 deaths recorded this month.,0.009950248756218905
+105,9,mortality,1 deaths recorded this month.,0.005025125628140704
+107,9,mortality,2 deaths recorded this month.,0.01015228426395939
+111,10,mortality,1 deaths recorded this month.,0.005128205128205128
+111,10,market_crash,Market Crash occurred with severity 0.37.,0.369978990128637
+113,10,mortality,2 deaths recorded this month.,0.010309278350515464
+117,10,mortality,1 deaths recorded this month.,0.005050505050505051
+118,10,mortality,1 deaths recorded this month.,0.005050505050505051
+119,10,mortality,3 deaths recorded this month.,0.015544041450777202
+119,10,harbor_disruption,Harbor Disruption occurred with severity 0.74.,0.7402420496078352
+120,10,mortality,1 deaths recorded this month.,0.005208333333333333

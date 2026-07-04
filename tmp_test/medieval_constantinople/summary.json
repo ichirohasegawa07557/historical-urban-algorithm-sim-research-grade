@@ -1,0 +1,21 @@
+{
+  "era": "medieval_constantinople",
+  "representative_city": "Medieval Constantinople",
+  "period_label": "Byzantine medieval fortified city",
+  "historical_order": 8,
+  "architectural_stage": "triple walls, basilicas, cisterns, harbors, imperial-religious core",
+  "years": 2,
+  "seed": 1,
+  "final_population": 96,
+  "final_wealth": 0.6154426861030817,
+  "final_trade": 0.5308486998648114,
+  "final_infrastructure": 0.46738628089682904,
+  "final_sanitation": 0.4158379395436045,
+  "final_pollution": 0.13976500943357112,
+  "final_disease_risk": 0.38240972304645265,
+  "total_births": 0,
+  "total_deaths": 19,
+  "total_in_migration": 0,
+  "total_out_migration": 5,
+  "event_count": 11
+}

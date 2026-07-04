@@ -1,0 +1,21 @@
+{
+  "era": "renaissance_planned_city",
+  "representative_city": "Pienza",
+  "period_label": "Renaissance humanist planned city",
+  "historical_order": 10,
+  "architectural_stage": "perspective piazza, palazzo, cathedral facade, axial design, proportional planning",
+  "years": 2,
+  "seed": 1,
+  "final_population": 99,
+  "final_wealth": 0.630888641666361,
+  "final_trade": 0.5042536133513729,
+  "final_infrastructure": 0.4898824134236923,
+  "final_sanitation": 0.5581257091602432,
+  "final_pollution": 0.12483054199678272,
+  "final_disease_risk": 0.32962211019327137,
+  "total_births": 0,
+  "total_deaths": 13,
+  "total_in_migration": 0,
+  "total_out_migration": 8,
+  "event_count": 10
+}

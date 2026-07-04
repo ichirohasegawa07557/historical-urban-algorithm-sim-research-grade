@@ -1,0 +1,14 @@
+month,year,event_type,description,severity
+2,1,mortality,1 deaths recorded this month.,0.008333333333333333
+4,1,mortality,1 deaths recorded this month.,0.00847457627118644
+5,1,mortality,2 deaths recorded this month.,0.017241379310344827
+8,1,mortality,1 deaths recorded this month.,0.008547008547008548
+12,1,mortality,2 deaths recorded this month.,0.01680672268907563
+13,2,smog_event,Smog Event occurred with severity 0.25.,0.2517496830998472
+14,2,mortality,1 deaths recorded this month.,0.008403361344537815
+16,2,mortality,2 deaths recorded this month.,0.01680672268907563
+18,2,mortality,4 deaths recorded this month.,0.034782608695652174
+20,2,mortality,1 deaths recorded this month.,0.008620689655172414
+21,2,mortality,1 deaths recorded this month.,0.008620689655172414
+22,2,mortality,1 deaths recorded this month.,0.008620689655172414
+24,2,mortality,1 deaths recorded this month.,0.008771929824561403

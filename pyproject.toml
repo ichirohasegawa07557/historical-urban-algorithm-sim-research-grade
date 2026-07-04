@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "historical-urban-algorithm-sim"
+version = "1.0.0"
+description = "Historical urban algorithm simulator across ancient, medieval, early modern, and modern industrial city archetypes."
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib", "pillow"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,21 @@
+{
+  "era": "tribal_village",
+  "representative_city": "Ethnic Kinship Village",
+  "period_label": "Pre-urban vernacular settlement",
+  "historical_order": 1,
+  "architectural_stage": "clan housing, ritual landscape, seasonal production zones",
+  "years": 40,
+  "seed": 42,
+  "final_population": 1,
+  "final_wealth": 0.06436607448453788,
+  "final_trade": 0.013462418784762035,
+  "final_infrastructure": 0.0,
+  "final_sanitation": 1.0,
+  "final_pollution": 0.0,
+  "final_disease_risk": 0.275,
+  "total_births": 4,
+  "total_deaths": 209,
+  "total_in_migration": 3,
+  "total_out_migration": 57,
+  "event_count": 156
+}

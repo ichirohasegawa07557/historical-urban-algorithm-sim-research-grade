@@ -1,0 +1,26 @@
+month,year,event_type,description,severity
+2,1,mortality,1 deaths recorded this month.,0.008403361344537815
+6,1,mortality,1 deaths recorded this month.,0.00847457627118644
+9,1,mortality,2 deaths recorded this month.,0.017391304347826087
+9,1,epidemic,Epidemic occurred with severity 0.29.,0.29046980741706907
+10,1,mortality,1 deaths recorded this month.,0.008771929824561403
+13,2,mortality,1 deaths recorded this month.,0.009009009009009009
+16,2,mortality,1 deaths recorded this month.,0.00909090909090909
+17,2,mortality,1 deaths recorded this month.,0.009174311926605505
+18,2,mortality,1 deaths recorded this month.,0.009259259259259259
+21,2,mortality,1 deaths recorded this month.,0.009433962264150943
+23,2,mortality,1 deaths recorded this month.,0.009615384615384616
+25,3,mortality,1 deaths recorded this month.,0.009708737864077669
+30,3,mortality,1 deaths recorded this month.,0.009900990099009901
+32,3,mortality,3 deaths recorded this month.,0.030612244897959183
+35,3,mortality,1 deaths recorded this month.,0.010309278350515464
+36,3,epidemic,Epidemic occurred with severity 0.57.,0.5720894103054097
+37,4,mortality,1 deaths recorded this month.,0.010526315789473684
+38,4,mortality,1 deaths recorded this month.,0.010638297872340425
+40,4,mortality,1 deaths recorded this month.,0.010752688172043012
+41,4,mortality,2 deaths recorded this month.,0.02197802197802198
+43,4,mortality,1 deaths recorded this month.,0.011111111111111112
+44,4,factional_stasis,Factional Stasis occurred with severity 0.22.,0.22359498586861976
+46,4,mortality,1 deaths recorded this month.,0.011235955056179775
+46,4,harbor_disruption,Harbor Disruption occurred with severity 0.49.,0.4894686008733864
+46,4,epidemic,Epidemic occurred with severity 0.57.,0.5726534636015396

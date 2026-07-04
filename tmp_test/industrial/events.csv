@@ -1,0 +1,10 @@
+month,year,event_type,description,severity
+1,1,mortality,1 deaths recorded this month.,0.010101010101010102
+1,1,factory_accident,Factory Accident occurred with severity 0.84.,0.8385721619352559
+3,1,mortality,2 deaths recorded this month.,0.020202020202020204
+4,1,mortality,1 deaths recorded this month.,0.01020408163265306
+5,1,factory_accident,Factory Accident occurred with severity 0.70.,0.6979713784096055
+6,1,mortality,1 deaths recorded this month.,0.01020408163265306
+9,1,mortality,1 deaths recorded this month.,0.010309278350515464
+10,1,mortality,1 deaths recorded this month.,0.010416666666666666
+11,1,mortality,1 deaths recorded this month.,0.010526315789473684

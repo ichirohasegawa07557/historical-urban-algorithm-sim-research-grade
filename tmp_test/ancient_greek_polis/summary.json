@@ -1,0 +1,21 @@
+{
+  "era": "ancient_greek_polis",
+  "representative_city": "Classical Athens",
+  "period_label": "Classical Greek polis",
+  "historical_order": 5,
+  "architectural_stage": "acropolis, agora, theater, stoas, temples, demes, harbor link",
+  "years": 2,
+  "seed": 1,
+  "final_population": 102,
+  "final_wealth": 0.6196423506321972,
+  "final_trade": 0.4625227795578417,
+  "final_infrastructure": 0.5251489727473675,
+  "final_sanitation": 0.4944425879171182,
+  "final_pollution": 0.14095314389363192,
+  "final_disease_risk": 0.35751496342636235,
+  "total_births": 1,
+  "total_deaths": 14,
+  "total_in_migration": 0,
+  "total_out_migration": 5,
+  "event_count": 17
+}

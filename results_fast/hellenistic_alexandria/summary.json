@@ -1,0 +1,21 @@
+{
+  "era": "hellenistic_alexandria",
+  "representative_city": "Alexandria",
+  "period_label": "Hellenistic planned metropolis",
+  "historical_order": 6,
+  "architectural_stage": "orthogonal grid, royal quarter, library, lighthouse, harbor infrastructure",
+  "years": 10,
+  "seed": 42,
+  "final_population": 133,
+  "final_wealth": 0.8657198784617166,
+  "final_trade": 0.4232423981245335,
+  "final_infrastructure": 0.29258263802131884,
+  "final_sanitation": 0.9253623278912947,
+  "final_pollution": 0.128974017234957,
+  "final_disease_risk": 0.24036839295624624,
+  "total_births": 0,
+  "total_deaths": 172,
+  "total_in_migration": 115,
+  "total_out_migration": 60,
+  "event_count": 101
+}
